@@ -23,16 +23,10 @@ I'm a **Software Engineer** passionate about building impactful solutions. I str
 - [odoo/odoo](https://github.com/odoo/odoo): Active participant in the Odoo ecosystem, improving ERP solutions for businesses.
 - [khaihoan123/sunslifestyle](https://github.com/khaihoan123/sunslifestyle): Personal version of the Sunslifestyle project.
 
-## 🏆 Achievements
-
-- Contributor to multiple open-source projects in the ERP and automation space.
-- Proven experience in streamlining business processes through software.
 
 ## 📫 Connect with Me
 
 - [LinkedIn](https://www.linkedin.com/in/hoangkhaihoan/)
-- [GitHub](https://github.com/khaihoan123)
-
 ---
 
 > “Code is a tool. Connection is the purpose.”  
